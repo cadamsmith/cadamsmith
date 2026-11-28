@@ -2,7 +2,7 @@
 
 **Software Engineer II @ [UKG](https://www.ukg.com/)** · Atlanta, GA
 
-I build data platforms and the tooling around them. At UKG that's the Workforce Intelligence Hub, a BigQuery and Dataform platform that turns workforce data from 10,000+ enterprise tenants into anonymized industry benchmarks. Before that I spent years keeping ASP.NET apps healthy at Auburn University, including leading the migration of 79 of them to modern infrastructure.
+I build data platforms and the tooling around them. At UKG that's the Workforce Intelligence Hub, a BigQuery and Dataform platform that turns workforce data from 10,000+ enterprise tenants into anonymized industry benchmarks. Before that I built and maintained ASP.NET apps at Auburn University.
 
 Most of what's here started as a fix for something that annoyed me at work:
 
