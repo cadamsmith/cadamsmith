@@ -1,6 +1,6 @@
 ### Hey, I'm Adam 👋
 
-**Software Engineer II @ [UKG](https://www.ukg.com/)** · Atlanta, GA
+**Software Engineer @ [UKG](https://www.ukg.com/)** · Atlanta, GA
 
 I build data platforms and the tooling around them. At UKG that's the Workforce Intelligence Hub, a BigQuery and Dataform platform that turns workforce data from 10,000+ enterprise tenants into anonymized industry benchmarks. Before that I built and maintained ASP.NET apps at Auburn University.
 
