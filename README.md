@@ -2,10 +2,7 @@
 
 **Software Engineer @ [UKG](https://www.ukg.com/)** · Atlanta, GA
 
-I build data platforms and the tooling around them. At UKG that's the data pipeline powering the Workforce Intelligence Hub, a BigQuery and Dataform platform that turns workforce data from 10,000+ enterprise tenants into anonymized industry benchmarks. Before that I built and maintained ASP.NET apps at Auburn University.
-
-Most of my side projects are tools I wished existed at work.
- 
+Projects
 - 💸 **[dataform-cost-check](https://github.com/cadamsmith/dataform-cost-check)**: a GitHub Action that puts a BigQuery cost estimate on every Dataform pull request
 - 🐉 **[dragon-bundles](https://github.com/cadamsmith/dragon-bundles)**: CSS/JS bundling for ASP.NET with one API across .NET Framework and .NET Core
 - 🔀 **[dataform-dag](https://github.com/cadamsmith/dataform-dag)**: a VS Code extension that draws your Dataform dependency graph as you edit
