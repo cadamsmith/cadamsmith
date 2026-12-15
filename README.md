@@ -6,4 +6,4 @@
 - 🐉 **[dragon-bundles](https://github.com/cadamsmith/dragon-bundles)**: CSS/JS bundling for ASP.NET with one API across .NET Framework and .NET Core
 - 🔀 **[dataform-dag](https://github.com/cadamsmith/dataform-dag)**: a VS Code extension that draws your Dataform dependency graph as you edit
 
-[cadamsmith.dev](https://cadamsmith.dev) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/cadamsmithdev) &nbsp;·&nbsp; [email](mailto:cadamsmith.dev@gmail.com)
+[cadamsmith.dev](https://cadamsmith.dev) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/cadamsmithdev) &nbsp;·&nbsp; [email](mailto:cadamsmith.dev@gmail.com)
